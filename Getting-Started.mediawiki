@@ -1,0 +1,17 @@
+===Adding ChimAARON as a Chimera Plugin===
+#Open Chimera
+#Tools &rarr; Additional Tools &rarr; Add third-party plugin location...
+#*this will open the Tools preferences menu
+#In the bottom portion of the preferences menu, press Add...
+#Navigate to the folder containing the ChimAARON and AaronTools directory
+#*press Open to select this folder
+#*if your files are organized as /path/to/plugins/ChimAARON and /path/to/plugins/AaronTools, the third-party plugins should read &bull; plugins - /path/to or &bull; /path/to/plugins (depending on a setting in your General preferences)
+#Press Save
+===Installing AaronTools Dependencies===
+AaronTools uses some modules that do not come with Chimera's Python distribution. These are cclib and future. You can install these manually, or you can let ChimAARON help you with the installation.
+
+If you don't have these modules but you have added ChimAARON as a Chimera plugin, open Chimera and go to Tools &rarr; ChimAARON &rarr; Get/backport AaronTools. This will open a menu with two buttons: 'install pip', and 'install dependencies'. ChimAARON will use pip to install the dependencies, so this button should be pressed first. Wait for pip to finish installing and updating before pressing 'install dependencies'. During these processes, monitor the Chimera reply log to make sure everything is installing without issue. 
+
+'''Note''' - if your Chimera installation is in a directory that requires administrator/root privileges to modify, you'll need to be running Chimera as an administrator or super user during this process. 
+
+When you restart Chimera, all of ChimAARON's tools should be enabled. 
