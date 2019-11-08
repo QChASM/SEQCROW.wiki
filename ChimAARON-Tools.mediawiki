@@ -1,0 +1,17 @@
+=Browse AaronTools Libraries=
+
+[[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/Icons/AaronTools_Libraries.png]]
+
+This tool allows you to browse the [https://github.com/QChASM/AaronTools/wiki#libraries AaronTools Libraries]. You can easily load in any ligands, substituents, and ring fragments. Ligands can be sorted by name, denticity, and coordinating elements. Substituents can be sorted by name and conformer information. 
+
+=AARON Input=
+
+[[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/Icons/AARON_Input.png]]
+
+Create an [https://github.com/QChASM/Aaron/wiki/More-on-AARON-Input-Files AARON input file] using loaded models. 
+
+=Visualize Normal Modes=
+
+[[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/Icons/normalModes.png]]
+
+Load in a Gaussian output file for a frequency job and display the normal modes as vectors or as an animation.
