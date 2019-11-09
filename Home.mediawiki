@@ -3,7 +3,7 @@ Welcome to the ChimAARON wiki!
 ChimAARON is a plugin for [https://www.cgl.ucsf.edu/chimera/ UCSF Chimera] that is built on our Python implementation of AaronTools. ChimAARON aims to add features that simplify setting up AARON jobs, as well as features that are useful for modifying and representing transition metal-catalyzed systems.
 
 =Documentation=
-Information on the GitHub wiki gives an overview of the ChimAARON plugin. 
+The GitHub wiki gives an overview of the ChimAARON plugin. 
 
 Much of the ChimAARON documentation can be accessed through Chimera (the <code>help command name</code> command or the 'Help' button on ChimAARON dialogs). You can also open up the HTML files in ChimAARON/helpdir. Using HTML rather than the GitHub wiki allows for more formatting options to convey detailed instructions about navigating menus and dialogs in Chimera. 
 
