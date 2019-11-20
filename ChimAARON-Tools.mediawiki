@@ -8,6 +8,8 @@ This tool allows you to browse the [https://github.com/QChASM/AaronTools/wiki#li
 
 Create an [https://github.com/QChASM/Aaron/wiki/More-on-AARON-Input-Files AARON input file] using loaded models. 
 
+[[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/helpdir/images/aaronInputDialog%20filled%20in.png]]
+
 =Visualize Normal Modes [[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/Icons/normalModes.png|border]]=
 
 Load in a Gaussian output file for a frequency job and display the normal modes as vectors or as an animation.
