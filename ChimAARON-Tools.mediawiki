@@ -15,3 +15,7 @@ Create an [https://github.com/QChASM/Aaron/wiki/More-on-AARON-Input-Files AARON 
 Load in a Gaussian output file for a frequency job and display the normal modes as vectors or as an animation.
 
 [[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/helpdir/images/normalModes.png]]
+
+=Structure Modification [[https://github.com/QChASM/ChimAARON/blob/master/ChimAARON/Icons/mapLigand.png|border]]=
+
+Swap a ligand, add or change a functional group, and close a ring.
