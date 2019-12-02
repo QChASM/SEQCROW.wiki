@@ -5,5 +5,5 @@ ChimAARON is a plugin for [https://www.cgl.ucsf.edu/chimera/ UCSF Chimera] that 
 =Documentation=
 The GitHub wiki gives an overview of the ChimAARON plugin. 
 
-Much of the ChimAARON documentation can be accessed through Chimera (use the <code>help</code> command on a ChimAARON command or the 'Help' button on ChimAARON dialogs). You can also open up the HTML files in ChimAARON/helpdir. Using HTML rather than the GitHub wiki allows for more formatting options to convey detailed instructions about navigating menus and dialogs in Chimera. 
+Much of the ChimAARON documentation can be accessed through Chimera (use the <code>help</code> command on a ChimAARON command or the 'Help' button on ChimAARON dialogs). You can also open up the HTML files in ChimAARON/helpdir. 
 
