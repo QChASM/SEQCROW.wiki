@@ -1,7 +1,7 @@
 Welcome to the ChimAARON wiki!
 =About=
 ChimAARON is a plugin for [https://www.cgl.ucsf.edu/chimerax/ UCSF ChimeraX] that is built on our Python implementation of [https://github.com/QChASM/AaronTools.py AaronTools].
-ChimAARON add features to ChimeraX that simplify building structures for QM computations.
+ChimAARON adds features to ChimeraX that simplify building structures for QM computations.
 
 A version of ChimAARON is also available for Chimera! See the [https://github.com/QChASM/ChimAARON/tree/Chimera Chimera branch]. 
 
