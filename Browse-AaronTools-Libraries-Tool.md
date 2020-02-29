@@ -1,0 +1,3 @@
+With this tool, you can peruse the <a href="https://github.com/QChASM/AaronTools.py/wiki/AaronTools-Libraries">AaronTools library</a>, as well as your personal library. Items can be loaded into ChimeraX. Library items can be sorted and filtered by name, coordination information, and conformer information. 
+
+<img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/browseLibraries.png">
