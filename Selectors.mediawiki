@@ -1,0 +1,6 @@
+= Overview =
+ChimAARON adds selectors that can be used with the [https://www.cgl.ucsf.edu/chimerax/docs/user/commands/select.html select] command.
+
+= tm =
+Select all transition metals
+
