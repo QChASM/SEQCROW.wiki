@@ -1,0 +1,7 @@
+= Ball-Stick-Endcap =
+Represent all non-H atoms with balls and sticks and hydrogens as endcaps. Also changes atoms to the Jmol color scheme and several lighting options. 
+<img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/representations/bse.png">
+
+= Stick =
+Represent all atoms with sticks. Also changes atoms to the Jmol color scheme and several lighting options. 
+<img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/representations/stk.png">
