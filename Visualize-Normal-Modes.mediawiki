@@ -1,4 +1,4 @@
-= Visualize Normal Modes Tool=
+= Visualize Normal Modes Tool [[https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/vectors.png |width=150px|Vectors]] =
 This tool can be used to represent normal mode displacements. Simply load a structure with normal mode information (''i.e.'' Gaussian or Orca frequency output). A normal mode can be represented with either vectors or an animation. The tool has options for changing the appearance of the vectors. 
 
-[[https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/normalModesDialog.png]] [[https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/vectors.png |width=450px|Vectors]]
+[[https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/normalModesDialog.png]]
