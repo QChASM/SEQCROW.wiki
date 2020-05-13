@@ -1,0 +1,39 @@
+= Overview =
+This tool can be used to build an input file for Gaussian, ORCA, or Psi4. The input file can be exported to a file or to the user's clipboard. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other options, such as keywords, can be entered manually. Functionals, basis sets, and other options defined by the user are stored for use later. 
+
+= Job Options =
+== Execution ==
+The user can control the number or CPU cores and memory for the job. Note that Gaussian and ORCA do not limit the job to the specified memory, just the memory used by some of the more memory-intensive parts of the job (<i>e.g.</i> electron repulsion integrals or storing wavefunction info). 
+
+For Gaussian, the user can also request the use to a checkpoint file. This can be used to either restart a job or save a job's progress. 
+
+== Geometry Optimization ==
+For geometry optimization jobs, the user can also select a transition state structure optimization or a constrained optimization. 
+
+For constrained optimizations, atoms and bonds can be selected on the molecule and added to the list of constraints. Two bonds or three atoms can be selected to constrain an angle. Three bonds or four atoms can be selected to constrain a torsion. 
+
+== Frequencies ==
+The user can select a temperature. This is used by the QM program to compute whatever thermochemistry it prints. Raman intensities can be requested for Gaussian and ORCA. For Gaussian, high-precision modes can be requested. This results in Gaussian printing 5 decimal places on normal modes as opposed to the default of 3. 
+
+== Solvent ==
+One of the implicit solvent models that are available in the selected QM package can be chosen. One of the built-in solvents can be specified. 
+
+= Functional =
+For each QM program, there are several enumerated functional options. Most of these options are popular DFT functionals. For Gaussian and ORCA, two semi-empirical methods are listed. For Psi4, two coupled cluster options are listed instead. An empirical dispersion method and an integration grid can be selected, though these typically only apply to DFT calculations. The user may also specify a functional keyword. When an input file that incorporates a user-defined keyword, that keyword will be saved. Double-clicking an item on the table of previously-used functionals will set the current functional to that. 
+
+= Basis Sets = 
+A few basis sets are enumerated. For Gaussian and ORCA, an ECP may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). Different basis sets can be used for different elements, however it is not possible to select multiple basis sets for one element. The user will also be prompted if an element is not included in any basis set. For ORCA and Psi4, it is possible to specify the basis set as auxiliary. If the basis set is built-in, this will specify the auxiliary version (<i>e.g.</i> specifying cc-pVTZ as an auxiliary "C" basis set will result in cc-pVTZ/C being used in the input file). As with functionals, other basis set keywords may be specified. 
+
+= Additional Options =
+== Gaussian ==
+Link 0 commands and route keywords and their options can be specified. Link 0 commands should not include the '%' (<i>e.g.</i> use "save" instead of "%save"). Also, comment lines and lines at the end of the file (<i>i.e.</i> for NBOREAD) can be added. 
+
+== ORCA ==
+Route and blocks, along with block options, can be specified. The '%' should not be included in block names (<i>e.g.</i> use "basis" instead of "%basis"). Comment lines can also be added. 
+
+== Psi4 ==
+Settings can be specified. Additional lines can be inserted before the molecule and after the job. For lines after the job, '$FUNCTIONAL' will be replaced with the keyword for the functional. As an example, 
+```python
+nrg, wfn = energy('$FUNCTIONAL', return_wfn=True)
+```
+can be added to compute the single point energy of the structure. Comment lines can also be added at the top of the file. 
