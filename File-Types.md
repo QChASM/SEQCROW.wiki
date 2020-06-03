@@ -2,7 +2,8 @@
 * XYZ 
 * Gaussian input file
 * Gaussian output file
-* Orca output file
+* ORCA output file
+* Psi4 output file
 
 # Writable File Types 
 * XYZ
