@@ -1,5 +1,5 @@
 = Overview =
-This tool can be used to build an input file for Gaussian, ORCA, or Psi4. The input file can be exported to a file or to the user's clipboard. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other options, such as keywords, can be entered manually. Functionals, basis sets, and other options defined by the user are stored for use later. 
+This tool can be used to build an input file for Gaussian, ORCA, or Psi4. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other options, such as keywords, can be entered manually. Functionals, basis sets, and other options defined by the user are stored for use later. 
 
 = Job Options =
 == Execution ==
@@ -48,3 +48,18 @@ nrg, wfn = energy('$FUNCTIONAL', return_wfn=True)
 can be added to compute the single point energy of the structure. Comment lines can also be added at the top of the file. 
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/psi4Options.png]]
+
+= Preview Input File =
+Clicking the 'View' menu option and selecting 'Preview' will open a dialog showing a preview of the file contents. This allows you to check that the file format is correct and all options are present before exporting the file or running the job. The preview updates automatically when any setting is changed, with a few exceptions for <i>e.g.</i> user-defined keywords. To force the preview to update, click the refresh button in the bottom corner of the preview. 
+
+= Presets = 
+Once job options have been set, you can save the options to a preset. Certain options may be excluded from the saved preset, such as the job type. You may also choose the elements a basis set applied to, so that the preset can be applied to structures with <i>e.g.</i> different functional groups. 
+
+[[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/savePresets.png]]
+
+Applying a preset will set the current options to whatever was saved in that preset. To apply a preset, click the 'Presets' menu option, select the file type, and then click the preset name. 
+
+Presets may be exported to a file. This file may be shared with another SEQCROW user, who can import the presets. 
+
+= Running Jobs =
+The input file given to one of the external software packages to run a calculation. The executable of the selected software package should be specified in the 'SEQCROW Jobs' section of the ChimeraX settings. Only one job can be running at a time. Jobs can be monitored using the [https://github.com/QChASM/SEQCROW/wiki/Job-Queue-Tool 'Job Queue' tool].
