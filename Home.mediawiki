@@ -1,10 +1,11 @@
 Welcome to the SEQCROW wiki!
 =About=
 SEQCROW is a plugin for [https://www.cgl.ucsf.edu/chimerax/ UCSF ChimeraX] that is built on our Python implementation of [https://github.com/QChASM/AaronTools.py AaronTools].
-SEQCROW adds features to SEQCROW that simplify building structures for QM computations.
+SEQCROW adds features to ChimeraX that simplify building structures and running QM computations.
 
-SEQCROW is still very much in development.  
+SEQCROW is still very much in development. 
 Check back frequently as we add features and fix bugs!
+If you experience a bug with one of SEQCROW's tools, please [https://github.com/QChASM/SEQCROW/issues/new/choose submit a bug report]. 
 
 A version of SEQCROW (ChimAARON) is also available for Chimera! See the [https://github.com/QChASM/ChimAARON/tree/Chimera Chimera branch]. 
 
