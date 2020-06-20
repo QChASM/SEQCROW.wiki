@@ -41,7 +41,7 @@ Route and blocks, along with block options, can be specified. The '%' should not
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/orcaOptions.png]]
 == Psi4 ==
-Settings can be specified. Additional lines can be inserted before the molecule and after the job. For lines after the job, '$FUNCTIONAL' will be replaced with the keyword for the functional. As an example, 
+Settings can be specified. Additional lines can be inserted before the molecule and after the job. For lines after the job, <code>$FUNCTIONAL</code> will be replaced with the keyword for the functional. As an example, 
 ```python
 nrg, wfn = energy('$FUNCTIONAL', return_wfn=True)
 ```
