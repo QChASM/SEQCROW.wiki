@@ -1,11 +1,11 @@
 # Readable File Types 
-* XYZ 
-* Gaussian input file
-* Gaussian output file
-* ORCA output file
-* Psi4 output file
+* XYZ (.xyz)
+* Gaussian input file (.gjf/.com)
+* Gaussian output file (.log)
+* ORCA output file (.out)
+* Psi4 output file (.dat)
 
 # Writable File Types 
-* XYZ
+* XYZ (.xyz)
 
 SEQCROW also has a [tool](https://github.com/QChASM/SEQCROW/wiki/Build-QM-Input-Tool) that can be used to build and export Gaussian, ORCA, or Psi4 input files.
