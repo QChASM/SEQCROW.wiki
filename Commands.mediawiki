@@ -1,0 +1,30 @@
+= closeRing =
+structure modification command that puts a ring on the selected atoms
+
+== usage ==
+closeRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>]
+
+* atom selection - selection of atoms
+* ring names - one or more (comma separated) ring names from the AaronTools ring library
+* residue names - change modified residue names to the specified names
+* modify - apply changes to the current structure or create a copy of the structure and modify that
+
+= rmsdAlign =
+structure analysis command that prints the RMSD between the specified models and the reference model to the log
+
+== usage ==
+rmsdAlign <i>model selection</i> reference <i>model selection</i> <nowiki>[</nowiki>sort <i>true | <b>false</b></i>] <nowiki>[</nowiki>align <i><b>true</b> | false</i>]
+
+* sort - order the atoms before computing the RMSD
+* align - move structures to the reference. If <i>false</i>, the RMSD will be computed for the unmoved structure relative to the reference structure. 
+
+= substitute =
+change substituents on atomic structures
+
+== usage ==
+substitute <i>atom selection</i> substituents <i>substituent names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>]
+
+* atom selection - selection of atoms
+* substituent names - one or more (comma separated) substituent names from the AaronTools substituent library
+* residue names - change modified residue names to the specified names
+* modify - apply changes to the current structure or create a copy of the structure and modify that
