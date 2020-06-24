@@ -63,7 +63,7 @@ Once options have been set, you can save the settings to a preset. Certain optio
 
 Applying a preset will set the current options to whatever was saved in that preset. To apply a preset, click the 'Presets' menu option, select the file type, and then click the preset name. 
 
-Presets may be exported to a file. This file may be shared with another SEQCROW user, who can import the presets. 
+Presets can be exported to a file. This file may be shared with another SEQCROW user, who can import the presets. 
 
 = Running Jobs =
 The input file is given to one of the external software packages to run a calculation. The executable corresponding to the selected file format should be specified in the 'SEQCROW Jobs' section of the ChimeraX settings. Only one job can be running at a time. Jobs can be monitored using the [https://github.com/QChASM/SEQCROW/wiki/Job-Queue-Tool 'Job Queue' tool].
