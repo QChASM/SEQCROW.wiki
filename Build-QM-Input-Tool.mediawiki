@@ -1,5 +1,5 @@
 = Overview =
-This tool can be used to build an input file for Gaussian, ORCA, or Psi4. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other options, such as keywords, can be entered manually. Functionals, basis sets, and other options defined by the user are stored for use later. 
+This tool can be used to build an input file for Gaussian, ORCA, or Psi4. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other settings can be entered manually. Methods, basis sets, and other options that are defined by the user are stored for use later. 
 
 = Job Options =
 == Execution ==
@@ -21,8 +21,8 @@ The user can select a temperature. This is used by the QM program to compute wha
 == Solvent ==
 Implicit solvent models, as well as solvent keywords, that are available in the selected QM package are listed. 
 
-= Functional =
-For each QM program, there are several enumerated functional options. Most of these options are popular DFT functionals. For Gaussian and ORCA, two semi-empirical methods are also listed. For Psi4, two coupled cluster theory options are listed. You can also specify a functional keyword by selecting 'other' on the dropdown menu. When you export or run an input file with a user-defined keyword, that keyword will be saved. Double-clicking an item on the table of previously-used functionals will set the current functional to that. 
+= Method =
+For each QM program, several methods are listed. Most of these options are popular DFT functionals. For Gaussian and ORCA, two semi-empirical methods are also listed. For Psi4, two coupled cluster theory options are listed. You can also specify a method keyword by selecting 'other' on the drop down menu. When you export or run an input file with a user-defined keyword, that keyword will be saved. Double-clicking an item on the table of previously-used methods will set the current method to that. 
 
 An empirical dispersion method and an integration grid can be selected, though these typically only apply to DFT calculations. 
 
@@ -30,11 +30,11 @@ An empirical dispersion method and an integration grid can be selected, though t
 = Basis Sets = 
 A few basis sets are enumerated. For Gaussian and ORCA, an ECP may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). Different basis sets can be used for different elements, however it is not possible to select multiple basis sets for one element. The user will also be prompted if an element is not included in any basis set. 
 
-For ORCA and Psi4, it is possible to specify the basis set as auxiliary. If the basis set is built-in, this will specify the auxiliary version (<i>e.g.</i> specifying cc-pVTZ as an auxiliary "C" basis set for ORCA will result in cc-pVTZ/C being used in the input file). As with functionals, other basis set keywords may be specified. 
+For ORCA and Psi4, it is possible to specify auxiliary basis sets. If the basis set is built-in, this will specify the auxiliary version (<i>e.g.</i> specifying cc-pVTZ as an auxiliary "C" basis set for ORCA will result in cc-pVTZ/C being used in the input file). As with methods, other basis set keywords may be specified. 
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/basisOptions.png]]
 = Additional Options =
-Most other options must be specified by the user. Like user-specified functionals and basis sets, these options are saved for use later. 
+Most other options must be specified by the user. Like user-specified methods and basis sets, these options are saved for use later. 
 
 == Gaussian ==
 Link 0 commands and route keywords and options can be specified. Link 0 commands should not include the '%' (<i>e.g.</i> use "save" instead of "%save"). Also, comment lines and lines at the end of the file (<i>i.e.</i> for NBOREAD) can be added. 
