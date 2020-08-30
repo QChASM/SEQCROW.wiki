@@ -61,6 +61,8 @@ There are selectors for substituents in the [http://catalysttrends.wheelergroupr
 |-
 |Ph      
 |-
+|SH
+|-
 |SCH3    
 |-
 |SiF3    
