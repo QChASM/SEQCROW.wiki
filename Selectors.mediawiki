@@ -1,6 +1,73 @@
 = Overview =
-ChimAARON adds selectors that can be used with the [https://www.cgl.ucsf.edu/chimerax/docs/user/commands/select.html select] command.
+ChimAARON adds selectors that can be used with the [https://www.cgl.ucsf.edu/chimerax/docs/user/commands/select.html select] command, or as an atom specification in any other ChimeraX command.
 
 = tm =
 Select all transition metals
 
+= Substituents =
+There are selectors for substituents in the [http://catalysttrends.wheelergroupresearch.com/AaronTools/substituents.php AaronTools substituent library] or your personal substituent library with alphanumeric names:
+{|
+|Ad      
+|-
+|BF2     
+|-
+|CCH     
+|-
+|CF3     
+|-
+|CH2Cl   
+|-
+|CH2F    
+|-
+|CH2OH   
+|-
+|CHCH2   
+|-
+|CHCl2   
+|-
+|CHF2    
+|-
+|CHO     
+|-
+|CN      
+|-
+|COCH3   
+|-
+|COOCH3  
+|-
+|Cy      
+|-
+|Et      
+|-
+|iPr     
+|-
+|Me      
+|-
+|Mes     
+|-
+|NH2     
+|-
+|NHOH    
+|-
+|NO      
+|-
+|NO2     
+|-
+|OCF3    
+|-
+|OH      
+|-
+|OMe     
+|-
+|Ph      
+|-
+|SCH3    
+|-
+|SiF3    
+|-
+|SiH3    
+|-
+|SuperMes
+|-
+|tBu     
+|}
