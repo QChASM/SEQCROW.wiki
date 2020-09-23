@@ -8,7 +8,7 @@ The Process Thermochemistry tool calculate thermal corrections to electronic ene
 
 The energy of each conformer group is calculated using the partition function of the conformer ensemble:
 <br>
-<img src="http://chart.apis.google.com/chart?cht=tx&chl=F^x=\sum_{i}^{j conformers}e^{-\beta E_{i,j}^x}">
+<img src="http://chart.apis.google.com/chart?cht=tx&chl=F^x=\sum_{i}^{conformers}e^{-\beta E_{i,j}^x}">
 <br>
 <img src="http://chart.apis.google.com/chart?cht=tx&chl=E_j^x=-\frac{1}{\beta}ln(F^x)">
 <br>
