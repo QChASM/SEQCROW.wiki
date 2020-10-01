@@ -5,7 +5,7 @@ ChimAARON adds selectors that can be used with the [https://www.cgl.ucsf.edu/chi
 Select all transition metals
 
 = Substituents =
-There are selectors for substituents in the [http://catalysttrends.wheelergroupresearch.com/AaronTools/substituents.php AaronTools substituent library] or your personal substituent library with alphanumeric names:
+There are selectors for substituents in the [http://catalysttrends.wheelergroupresearch.com/AaronTools/substituents.php AaronTools substituent library] or your personal substituent library with alphanumeric names. These selectors do not depend on the names, serial number, or residue of the atoms - only the elements and the connectivity pattern. 
 {|
 |Ad      
 |-
