@@ -8,3 +8,4 @@ Represent all atoms with sticks. Also changes atoms to the Jmol color scheme and
 
 = VDW = 
 Represent all atoms with van der Waals spheres. Also changes atoms to the Jmol color scheme and several lighting options. 
+<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/representations/vdw.png">
