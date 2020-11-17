@@ -5,3 +5,6 @@ Represent all non-H atoms with balls and sticks and hydrogens as endcaps. Also c
 = Stick =
 Represent all atoms with sticks. Also changes atoms to the Jmol color scheme and several lighting options. 
 <img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/representations/stk.png">
+
+= VDW = 
+Represent all atoms with van der Waals spheres. Also changes atoms to the Jmol color scheme and several lighting options. 
