@@ -12,6 +12,8 @@ fuseRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki>
 = percentVolumeBuried =
 calculate volume buried by ligands around a metal center
 
+%V<sub>bur</sub> values are printed to the log
+
 == usage ==
 percentVolumeBuried <i>model selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | Bondi] <nowiki>[</nowiki>scale 1.17] <nowiki>[</nowiki>method <b>Lebedev</b> | Monte-Carlo] <nowiki>[</nowiki>radialPoints <b>20</b> | 32 | 64 | 75 | 99 | 127] <nowiki>[</nowiki>angularPoints 110 | 194 | 302 | 590 | 974 | <b>1454</b> | 2030 | 2702 | 5810] <nowiki>[</nowiki>minimumIterations 25] <nowiki>[</nowiki>onlyAtoms <i>atom selection</i>] <nowiki>[</nowiki>centerAtoms <i>atom selection</i>] <nowiki>[</nowiki>radius 3.5]
 * radii - VDW radii for atoms
@@ -25,7 +27,9 @@ percentVolumeBuried <i>model selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | 
 * radius - radius of sphere around center atom
 
 = rmsdAlign =
-structure analysis command that prints the RMSD between the specified models and the reference model to the log
+can be used to align structures to minimize the RMSD between them
+
+RMSD values are printed to the log
 
 == usage ==
 rmsdAlign <i>model selection</i> reference <i>model selection</i> <nowiki>[</nowiki>sort <i>true | <b>false</b></i>] <nowiki>[</nowiki>align <i><b>true</b> | false</i>]
@@ -36,6 +40,7 @@ rmsdAlign <i>model selection</i> reference <i>model selection</i> <nowiki>[</now
 = sterimol = 
 calulate the L, B<sub>1</sub>, and B<sub>5</sub> Sterimol parameters for substituents
 
+parameter values are printed to the log
 == usage ==
 sterimol <i>atom selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | Bondi] <nowiki>[</nowiki>showVectors <b>true</b> | false] <nowiki>[</nowiki>showRadii <b>true</b> | false]
 * atom selection - substituent(s)
