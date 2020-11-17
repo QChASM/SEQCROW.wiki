@@ -29,3 +29,18 @@ substitute <i>atom selection</i> substituents <i>substituent names</i> <nowiki>[
 * residue names - change modified residue names to the specified names
 * guessAvoid - selected atom and the shortest group connected to it will be replaced with new substituents. Currently only looks within the selected atom's residue. 
 * modify - apply changes to the current structure or create a copy of the structure and modify that
+
+= percentVolumeBuried =
+calculate volume buried by ligands around a metal center
+
+== usage ==
+percentVolumeBuried <i>model selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | Bondi] <nowiki>[</nowiki>scale 1.17] <nowiki>[</nowiki>method <b>Lebedev</b> | Monte-Carlo] <nowiki>[</nowiki>radialPoints <b>20</b> | 32 | 64 | 75 | 99 | 127] <nowiki>[</nowiki>angularPoints 110 | 194 | 302 | 590 | 974 | <b>1454</b> | 2030 | 2702 | 5810] <nowiki>[</nowiki>minimumIterations 25] <nowiki>[</nowiki>onlyAtoms <i>atom selection</i>] <nowiki>[</nowiki>centerAtoms <i>atom selection</i>] <nowiki>[</nowiki>radius 3.5]
+* radii - VDW radii for atoms
+* scale - scale VDW radii by this amount
+* method - numerical integration method
+* radialPoints - number of radial points for Lebedev integration
+* angularPoints - number of angular points for Lebedev integration
+* minimumIterations - minimum iterations for Monte-Carlo integration. Each iteration is a batch of 3000 points within the sphere. Iterations might continue beyond this if the integral has not converged. 
+* onlyAtoms - only calculate the volume buried by the specified atoms. Default is all non-center atoms.
+* centerAtoms - uses specified atoms as the center. Default is any transition metal element. 
+* radius - radius of sphere around center atom
