@@ -1,8 +1,8 @@
-= closeRing =
+= fuseRing =
 structure modification command that puts a ring on the selected atoms
 
 == usage ==
-closeRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>]
+fuseRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>]
 
 * atom selection - selection of atoms
 * ring names - one or more (comma separated) ring names from the AaronTools ring library
