@@ -55,3 +55,16 @@ substitute <i>atom selection</i> substituents <i>substituent names</i> <nowiki>[
 * guessAvoid - selected atom and the shortest group connected to it will be replaced with new substituents. Currently only looks within the selected atom's residue. 
 * modify - apply changes to the current structure or create a copy of the structure and modify that
 
+= tsbond =
+represent a bond as forming/breaking
+
+all TS bonds for each model are grouped together, sharing color, radius, and transparency
+
+== usage ==
+tsbond <i>atom or bond selection</i> <nowiki>[</nowiki>transparency 50] <nowiki>[</nowiki>color rgb(170,255,255)] <nowiki>[</nowiki>radius 0.16]
+
+~tsbond <i>atom or bond selection</i>
+
+* transparency - transparency of bond group
+* color - color of bond
+* radius - width of bond
