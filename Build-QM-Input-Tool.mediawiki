@@ -26,7 +26,10 @@ For each QM program, several methods are listed. Most of these options are popul
 
 An empirical dispersion method and an integration grid can be selected, though these typically only apply to DFT calculations. 
 
+For Psi4, SEQCROW allows you to manually define monomers in SAPT calculations. 
+
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/functionalOptions.png]]
+
 = Basis Sets = 
 A few basis sets are enumerated. For Gaussian and ORCA, an ECP may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). Different basis sets can be used for different elements, however it is not possible to select multiple basis sets for one element. The user will also be prompted if an element is not included in any basis set. 
 
