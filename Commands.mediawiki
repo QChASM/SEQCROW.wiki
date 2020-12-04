@@ -12,7 +12,7 @@ fuseRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki>
 = percentVolumeBuried =
 calculate volume buried by ligands around a metal center
 
-%V<sub>bur</sub> values are printed to the log
+%V<sub>bur</sub> values are printed to the log. These values are useful for quantifying the steric bulk around a reaction center. See [https://doi.org/10.1021/om8001119 <i>Organometallics</i> 2008, 27, 12, 2679–2681] for more details. 
 
 == usage ==
 percentVolumeBuried <i>model selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | Bondi] <nowiki>[</nowiki>scale 1.17] <nowiki>[</nowiki>method <b>Lebedev</b> | Monte-Carlo] <nowiki>[</nowiki>radialPoints <b>20</b> | 32 | 64 | 75 | 99 | 127] <nowiki>[</nowiki>angularPoints 110 | 194 | 302 | 590 | 974 | <b>1454</b> | 2030 | 2702 | 5810] <nowiki>[</nowiki>minimumIterations 25] <nowiki>[</nowiki>onlyAtoms <i>atom selection</i>] <nowiki>[</nowiki>centerAtoms <i>atom selection</i>] <nowiki>[</nowiki>radius 3.5]
@@ -38,9 +38,11 @@ rmsdAlign <i>model selection</i> reference <i>model selection</i> <nowiki>[</now
 * align - move structures to the reference. If <i>false</i>, the RMSD will be computed for the unmoved structure relative to the reference structure. 
 
 = sterimol = 
-calulate the L, B<sub>1</sub>, and B<sub>5</sub> Sterimol parameters for substituents
+calculate the L, B<sub>1</sub>, and B<sub>5</sub> Sterimol parameters for substituents
 
 parameter values are printed to the log
+
+Sterimol parameters are useful for quantifying the size of an unsymmetric substituent. An overview of steric parameters can be found in [https://doi.org/10.1038/nchem.1297 <i>Nature Chem</i> 2012 4, 366–374].
 == usage ==
 sterimol <i>atom selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | Bondi] <nowiki>[</nowiki>showVectors <b>true</b> | false] <nowiki>[</nowiki>showRadii <b>true</b> | false]
 * atom selection - substituent(s)
