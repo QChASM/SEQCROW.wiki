@@ -24,16 +24,24 @@ Implicit solvent models, as well as solvent keywords, that are available in the 
 = Method =
 For each QM program, several methods are listed. Most of these options are popular DFT functionals. For Gaussian and ORCA, two semi-empirical methods are also listed. For Psi4, two coupled cluster theory options are listed. You can also specify a method keyword by selecting 'other' on the drop down menu. When you export or run an input file with a user-defined keyword, that keyword will be saved. Double-clicking an item on the table of previously-used methods will set the current method to that. 
 
-An empirical dispersion method and an integration grid can be selected, though these typically only apply to DFT calculations. 
+An empirical dispersion correction can be selected, though this typically only applies to DFT calculations. Dispersion corrections can be important for non-covalent interactions, such as a system with two separate molecules. 
+
+The integration grid can also be selected. Most DFT methods require a numerical integration to calculate the exchange-correlation contribution to the total energy. Numerical integration methods introduce error into the calculation, but are often necessitated by the complex form of the exchange-correlation calculation. Integration errors do not have a significant impact on the electronic energy of the system, but can shift the free energies by several kcal/mol, primarily due to errors in low-frequency vibrational modes. These errors can compound when calculating free energy differences (<i>e.g.</i> to calculate a reaction barrier height). The error can be reduced by selecting a finer grid or mitigated by using quasi-RRHO<sup>[https://github.com/QChASM/SEQCROW/wiki/Build-QM-Input-Tool/#citations 1]</sup> or quasi-harmonic<sup>[https://github.com/QChASM/SEQCROW/wiki/Build-QM-Input-Tool/#citations 2]</sup> free energies instead of RRHO free energy. More details and examples can be found [https://chemrxiv.org/articles/preprint/Popular_Integration_Grids_Can_Result_in_Large_Errors_in_DFT-Computed_Free_Energies/8864204 here]
 
 For Psi4, SEQCROW allows you to manually define monomers in SAPT calculations. 
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/functionalOptions.png]]
 
 = Basis Sets = 
-A few basis sets are enumerated. For Gaussian and ORCA, an ECP may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). Different basis sets can be used for different elements, however it is not possible to select multiple basis sets for one element. The user will also be prompted if an element is not included in any basis set. 
+A few basis sets are enumerated. Different basis sets can be used for different elements, however it is not possible to select multiple basis sets for one element. The user will also be prompted if an element is not included in any basis set. Diffuse basis sets (<i>e.g.</i> 6-311<b>+</b>G(2d,p) or def2-SVP<b>D</b>) are recommended for anions, zwitterions, systems with highly localized electron density, systems that are strained (<i>e.g.</i> 3-membered rings), conjugated systems, or systems with significant non-covalent interactions. 
 
 For ORCA and Psi4, it is possible to specify auxiliary basis sets. If the basis set is built-in, this will specify the auxiliary version (<i>e.g.</i> specifying cc-pVTZ as an auxiliary "C" basis set for ORCA will result in cc-pVTZ/C being used in the input file). As with methods, other basis set keywords may be specified. 
+
+For Gaussian and ORCA, an effective core potential (ECP) may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). ECP's are basis sets with fewer basis functions for core electrons. They are often employed for heavier elements (row 5+) to reduce the computational cost associated with the number of orbitals on these atoms. The time-saving benefit should be weighed against the accuracy cost that comes with reducing the number of basis functions. The alternative is to use an all-electron basis set with or without including a relativistic correction. Consult you software's manual to see what relativistic corrections are available. Several recommendations from [https://sites.google.com/site/orcainputlibrary/effective-core-potentials the ORCA team] are:
+* Do not use an ECP for elements in the first 4 rows of the periodic table. Instead, use an all-electron basis set (<i>e.g.</i> dev2-[X]VP or cc-pV[n]Z).
+* An ECP might not speed up your calculation very much if there is only one heavy metal. 
+* A relativistic correction method might run into numerical issues during geometry optimization. An ECP might be sufficient for optimizing the geometry. 
+* Some ECP's should be accompanied by a particular all-electron basis set on lighter elements(<i>e.g.</i> def2-[X]VP and SDD/ECP[<i>n</i>][X][Y]). 
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/basisOptions.png]]
 = Additional Options =
@@ -70,3 +78,8 @@ Presets can be exported to a file. This file may be shared with another SEQCROW 
 
 = Running Jobs =
 The input file is given to one of the external software packages to run a calculation. The executable corresponding to the selected file format should be specified in the 'SEQCROW Jobs' section of the ChimeraX settings. Only one job can be running at a time. Jobs can be monitored using the [https://github.com/QChASM/SEQCROW/wiki/Job-Queue-Tool 'Job Queue' tool].
+
+= Citations =
+1. [https://doi.org/10.1002/chem.201200497 Grimme's quasi-RRHO free energy]
+
+2. [https://doi.org/10.1021/jp205508z Truhlar's quasi-harmonic free energy]
