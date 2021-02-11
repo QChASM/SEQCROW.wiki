@@ -4,6 +4,7 @@
 * Gaussian output file (.log)
 * ORCA output file (.out)
 * Psi4 output file (.dat)
+* Formatted checkpoint file (.fchk, structure only)
 
 # Writable File Types 
 * XYZ (.xyz)
