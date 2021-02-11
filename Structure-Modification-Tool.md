@@ -53,3 +53,10 @@ Change the element of selected atoms by clicking the 'change selected elements' 
 New atoms can be dropped into existing structures or used to start a new structure. Select the structure on the drop-down menu and press the 'place in' button. 
 
 Selected atoms can also be deleted by clicking the 'delete selected atoms' button.
+
+
+# See Also
+* <a href="https://www.rbvi.ucsf.edu/chimerax/docs/user/tools/buildstructure.html">ChimeraX Build Structure</a> tool
+* SEQCROW's <a href="https://github.com/QChASM/SEQCROW/wiki/Commands#substitute">`substitute`</a> command
+* SEQCROW's <a href="https://github.com/QChASM/SEQCROW/wiki/Commands#fuseRing">`fuseRing`</a> command
+* SEQCROW's <a href="https://github.com/QChASM/SEQCROW/wiki/Add-to-Personal-Library-Tool">Add to Personal Library</a> tool
