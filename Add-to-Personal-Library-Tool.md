@@ -1,5 +1,7 @@
 This tool can be used to add substituents, ligands, or rings to your personal AaronTools library. To preview a structure before adding it to your library, leave the "name" entry blank. 
 
+<img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/addToLibrary.png">
+
 # Substituents
 To add a substituent, select the atoms belonging to that substituent. You may also enter conformer information that can be used by <a href="https://github.com/QChASM/Aaron/wiki">AARON</a> for conformer searches. 
 
@@ -17,4 +19,3 @@ To add a ring, select the path AaronTools should walk around the ring.
 
 Rings can be added to structures with the <a href="https://github.com/QChASM/SEQCROW/wiki/Structure-Modification-Tool">structure editing tool</a> or <a href="https://github.com/QChASM/SEQCROW/wiki/Commands#fuseRing">`fuseRing` command</a>.
 
-<img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/addToLibrary.png">
