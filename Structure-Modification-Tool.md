@@ -56,7 +56,7 @@ Selected atoms can also be deleted by clicking the 'delete selected atoms' butto
 
 
 # See Also
-* <a href="https://www.rbvi.ucsf.edu/chimerax/docs/user/tools/buildstructure.html">ChimeraX Build Structure</a> tool
+* ChimeraX's <a href="https://www.rbvi.ucsf.edu/chimerax/docs/user/tools/buildstructure.html">Build Structure</a> tool
 * SEQCROW's <a href="https://github.com/QChASM/SEQCROW/wiki/Commands#substitute">`substitute`</a> command
 * SEQCROW's <a href="https://github.com/QChASM/SEQCROW/wiki/Commands#fuseRing">`fuseRing`</a> command
 * SEQCROW's <a href="https://github.com/QChASM/SEQCROW/wiki/Add-to-Personal-Library-Tool">Add to Personal Library</a> tool
