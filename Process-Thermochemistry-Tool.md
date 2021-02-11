@@ -1,5 +1,7 @@
 The Process Thermochemistry tool calculate thermal corrections to electronic energy. This requires a structure with an associated energy and/or frequency information (<i>i.e</i> Gaussian, ORCA, or Psi4 output). Multiple conformers can be grouped together to calculate relative energies. Thermochemistry information can be exported by saving to a file or copying directly to the clipboard in CSV format. 
 
+The quasi-RRHO free energy from <a href="https://doi.org/10.1002/chem.201200497">Grimme</a> and the quasi-harmonic free energy from <a href="https://doi.org/10.1021/jp205508z">Truhlar <i>et. al.</i></a> can both be used to mitigate errors in vibration frequencies. In short, quasi-RRHO uses a damping function on the entropy contribution of frequencies, and the entropy is supplemented with rotational entropy. Modes with frequencies below ω<sub>0</sub> are dampened much more than those above. Quasi-harmonic treats all frequencies below ω<sub>0</sub> as ω<sub>0</sub>.
+
 <img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/thermochem.png">
 
 <img src="https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/relativeThermochem.png">
