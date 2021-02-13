@@ -16,6 +16,17 @@ To draw H-bonds, set the desired appearance using the options on the "H-bonds" t
 ## coordination bonds
 To draw metal coordination bonds (bonds involving d-block or alkali atoms), specify the desired appearance on the "coordination bonds" tab and click the "draw metal coordination bonds". All coordination bonds can be removed by clicking the "erase all metal coordination bonds" button.
 
+## changing bond length
+To change the length of a bond (or distance between a pair of atoms), select the bond, pseudobond, or pair of atoms. Then, enter the desired bond length. Choose what group of atoms to move to change the bond to the desired length: both, smaller, or larger:
+* both - move both sides by half the distance needed
+* smaller - move the smaller size only
+* larger - move the larger size only
+The 'smaller' and 'larger' sides are determined based on the number of atoms on either end of the bond. If there is a tie, the sum of atom masses is used instead.
+
+For convenience, average bond lengths can also be looked up.
+
+Click the "change selected bond lengths" to make the changes.
+
 # See Also
 * ChimeraX's <a href="https://www.cgl.ucsf.edu/chimerax/docs/user/tools/hbonds.html">ChimeraX H-bonds tool</a>.
 * ChimeraX's <a href="https://www.cgl.ucsf.edu/chimerax/docs/user/commands/bond.html">`bond`</a> command
