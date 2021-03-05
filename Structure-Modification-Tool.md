@@ -39,6 +39,8 @@ Switch to the 'fuse ring' tab of the tool.
 
 Select two atoms to which the ring will be attached. The ring will contain atoms along the path between these two atoms, supplemented by atoms from the ring in the library. Enter a ring name from the ring library. To pull up a list of rings in the library, click the 'from library...' button. Selecting an item on the list will also populate the 'ring name' on the main tool window. 
 
+If there are multiple versions of the ring in the library (<i>e.g.</i>, cyclohexane and cyclohexane.1), checking the "try multiple" will ensure all versions of the ring are tried and the best one is used. 
+
 To create a copy of the structure with the ring attached, uncheck the 'modify selected structure' box. Multiple copies with different rings can be created by separating ring names with commas. The name of the residue to which the ring is being attached can be changed by entering a new, valid, residue name. If several rings are being attached to copies of the structure, new residue names can also be separated by commas, each corresponding to the new ring.
 
 Finally, click the 'put a ring on current selection' button to add a ring to the structure.
