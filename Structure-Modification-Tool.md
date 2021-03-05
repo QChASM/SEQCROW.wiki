@@ -15,6 +15,8 @@ Select the new substituent using its name in the library. You can click the 'fro
 
 If you are concerned about steric clashing with the new substituent, check the 'relax substituent' box. This will rotate the new substituent to reduce clashing. 
 
+By default, atom names are the element symbol and a number (<i>e.g.</i>, C1, H7). In some cases, particularly protein side chains, it is preferable to name atoms by how far they are from another atom with names like CA, CB, CG, and so on. SEQCROW will attempt to use this naming scheme when you check the 'use distance names' box. Note that the names are determined on-the-fly, so check to make sure they are proper.  
+
 To create a copy of the structure with the modified substituent instead of changing the original structure, uncheck the 'modify selected structure' box. This will also allow you generate many different structures with different substituents at once. Substituent names can be separated by commas, and a new copy of the structure will be created for each substituent. 
 
 The name of residues can be changed when a substituent is changed by filling in the 'new residue name' box. Residue names should be alphanumeric and no more than 4 characters long. If the 'modify selected structure' box is also unchecked, names can be comma-separated like substituent names to rename the residue in each copy of the structure.
