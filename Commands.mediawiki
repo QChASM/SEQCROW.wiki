@@ -54,13 +54,14 @@ sterimol <i>atom selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | Bondi] <nowi
 change substituents on atomic structures
 
 == usage ==
-substitute <i>atom selection</i> substituents <i>substituent names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>guessAvoid<i> <b>true</b> | false</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>]
+substitute <i>atom selection</i> substituents <i>substituent names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>guessAvoid<i> <b>true</b> | false</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>] <nowiki>[</nowiki>useRemoteness <i>true | <b>false</b></i>]
 
-* atom selection - selection of atoms
+* atom selection - selection of atoms (the substituent atom bonded to the rest of the molecule or entire substituent)
 * substituent names - one or more (comma separated) substituent names from the AaronTools substituent library
 * residue names - change modified residue names to the specified names
 * guessAvoid - selected atom and the shortest group connected to it will be replaced with new substituents. Currently only looks within the selected atom's residue. 
 * modify - apply changes to the current structure or create a copy of the structure and modify that
+* useRemoteness - attempt to use distance-based atom names, such as CA, CB, CG, etc.
 
 = tsbond =
 represent a bond as forming/breaking
