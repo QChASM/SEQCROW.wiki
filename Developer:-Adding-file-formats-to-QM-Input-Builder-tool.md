@@ -168,7 +168,7 @@ class QMInputFileInfo:
 ```
                 
 # Specifying Sections for Additional Options
-The `QMInputFileInfo.keyword_options` attribute should be a `SEQCROW.tools.input_generate.KeywordOptions` subclass, which specifies the options that appear on the 'additional options' tab of the QM Input Builder tool. Below is an example of one such subclass:
+The `QMInputFileInfo.keyword_options` attribute should be a `SEQCROW.tools.input_generator.KeywordOptions` subclass, which specifies the options that appear on the 'additional options' tab of the QM Input Builder tool. Below is an example of one such subclass:
 
 ```py
 class SimpleGaussianKeywordOptions(KeywordOptions):
