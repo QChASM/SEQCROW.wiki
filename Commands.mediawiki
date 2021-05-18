@@ -9,6 +9,26 @@ fuseRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki>
 * residue names - change modified residue names to the specified names
 * modify - apply changes to the current structure or create a copy of the structure and modify that
 
+= highlight =
+outline atoms and bonds to make them stand out more 
+
+== usage ==
+highlight <i>selection</i> <nowiki>[transparency</nowiki> 50] <nowiki>[color</nowiki> rgb(0,255,0)] <nowiki>[scale</nowiki> 1.5]
+
+~highlight <i>selection</i>
+
+* transparency - transparency of highlight
+* color - color of highlight
+* scale - how much larger the highlights will be compared to their respective atoms or bonds
+
+= lookDown =
+reorient the molecule to align the vector from one atom to another along the x, y, or z axis
+
+== usage ==
+lookDown <i>atom1</i> <nowiki>[atom2</nowiki> <i>atom2</i>] <nowiki>[axis</nowiki> x | y | <b>z</b>] <nowiki>[printRotation</nowiki> true | <b>false</b>]
+* axis - axis to which the vector is aligned; z is out of the plane of the screen
+* printRotation - print rotation matrix to the log
+
 = percentVolumeBuried =
 calculate volume buried by ligands around a metal center
 
@@ -25,6 +45,19 @@ percentVolumeBuried <i>model selection</i> <nowiki>[</nowiki>radii <b>UMN</b> | 
 * onlyAtoms - only calculate the volume buried by the specified atoms. Default is all non-center atoms.
 * centerAtoms - uses specified atoms as the center. Default is any transition metal element. 
 * radius - radius of sphere around center atom
+
+= pointGroup =
+Determine the point group (Schönflies) for a model
+
+== usage ==
+pointGroup <i>model selection</i> <nowiki>[</nowiki>printElements true | <b>false</b>] <nowiki>[</nowiki>displayElements <b>true</b> | false]
+<nowiki>[</nowiki>tolerance 0.1] <nowiki>[</nowiki>axisTolerance 0.5] <nowiki>[</nowiki>maxRotation 6] 
+* printElements - print symmetry elements (proper rotation axes, inversion centers, etc.) to the log
+* displayElements - add points, arrows, and discs to represent the inversion centers and axes or planes of symmetry
+* tolerance - tolerance for testing whether a symmetry element is valid
+* axisTolerance - tolerance in degrees for determining if two axes of symmetry are coincident
+* maxRotation - highest order proper rotations to test for
+
 
 = rmsdAlign =
 can be used to align structures to minimize the RMSD between them
