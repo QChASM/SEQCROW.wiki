@@ -1,0 +1,3 @@
+The coordination complex generator will create all unique structures for a given coordination geometry and set of ligands. This uses the predetermined library from <a href="https://doi.org/10.1021/acs.inorgchem.8b01133">Inorg. Chem. 2018, 57, 17, 10557–10567</a>. You can choose the element of the central atom, the coordination geometry, whether to relax ligands to minimize steric clashing, and an appropriate number of mono- or bidentate ligands. 
+
+<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/coordinationComplex.png">
