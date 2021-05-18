@@ -64,6 +64,24 @@ class QMInputFileInfo:
     # for how the KeywordOptions can be used to add whatever options they want
     initial_options = dict()
     
+    # whether this software is capable of running parallel threads
+    parallel = True
+    
+    # whether memory can be specified
+    memory = True
+    
+    # whether optimization jobs are available
+    optimization = True
+    
+    # whether TS optimization is available
+    ts_optimization = True
+    
+    # whether constrained optimization is available
+    const_optimization = True
+    
+    # whether frequency jobs are available
+    frequency = True
+    
     # file filter for QFileDialog.getOpenFileName
     # if None, will be disabled when 'read checkpoint' is checked
     save_checkpoint_filter = None
@@ -76,12 +94,12 @@ class QMInputFileInfo:
     basis_file_filter = None
     
     # filter for saving a file in this format
-    save_file_filer = None
+    save_file_filter = None
     
     # whether or not Raman intensities can be computed
     raman_available = False
     
-    # whether or not high-precision vibrational mode displacement vectors can be requested
+    # whether or not high-precision vibrational mode dispacement vectors can be requested
     # basically Gaussian-only option
     hpmodes_available = False
     
@@ -165,71 +183,7 @@ class QMInputFileInfo:
         checkpoint_file - str, path to checkpoint file
         """
         return dict()
-```
-                
-# Specifying Sections for Additional Options
-The `QMInputFileInfo.keyword_options` attribute should be a `SEQCROW.tools.input_generator.KeywordOptions` subclass, which specifies the options that appear on the 'additional options' tab of the QM Input Builder tool. Below is an example of one such subclass:
 
-```py
-class SimpleGaussianKeywordOptions(KeywordOptions):
-    # items that appear on the 'position' option on the 'additional options' tab
-    # the value is the key that will be used in the dictionary added to the
-    # theory's kwargs attribute
-    items = {
-        'route': GAUSSIAN_ROUTE,
-        'comment': GAUSSIAN_COMMENT,
-    }
-
-    # settings names for storing what's been used before
-    previous_option_name = "previous_gaussian_options"
-    last_option_name = "last_gaussian_options"
-
-    @classmethod
-    def get_options_for(cls, name, last, previous):
-        """
-        returns a widget for the specified option
-        name - name of option (key in cls.items dictionary)
-        last - dictionary or list of the options that were used the last
-               time a file of this format was saved
-        previous - dictionary or list of options that have been used before
-        returns a widget to fill the tab
-        """
-        if name == "route":
-            if last is None:
-                last_dict = {}
-            else:
-                last_dict = last
-
-            if previous is None:
-                previous_dict = {}
-            else:
-                previous_dict = previous
-
-            return TwoLayerKeyWordOption(
-                "keywords",
-                last_dict,
-                previous_dict,
-                "double click to add %s=(%s)",
-                one_opt_per_kw=False
-            )
-
-        elif name == "comment":
-            if last is None:
-                last_list = []
-            else:
-                last_list = last
-
-            if previous is None:
-                previous_list = []
-            else:
-                previous_list = previous
-
-            return OneLayerKeyWordOption(
-                "comment",
-                last_list,
-                previous_list,
-                multiline=True
-            )
 ```
 
 The `get_options_for` returns a widget to be placed on the 'additional options' tab what that item is selected. SEQCROW has two widgets that may be used in many cases:
