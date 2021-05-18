@@ -1,28 +1,32 @@
 = Overview =
-This tool can be used to build an input file for Gaussian, ORCA, or Psi4. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other settings can be entered manually. Methods, basis sets, and other options that are defined by the user are stored for use later. 
+This tool can be used to build an input file for Gaussian, ORCA, Psi4, or SQM. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. SQM is included with ChimeraX >= 1.2, so it does not need to be installed separately. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other settings can be entered manually. Methods, basis sets, and other options that are defined by the user are stored for use later.
 
 = Job Options =
 == Execution ==
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/jobSettings.png]]
 
-The user can control the number or CPU cores and memory for the job. Note that Gaussian and ORCA do not limit the job to the specified memory, just the memory used by some of the more memory-intensive parts of the job (<i>e.g.</i> electron repulsion integrals or storing wavefunction info). 
+The user can control the number or CPU cores and memory for the job. Note that Gaussian and ORCA do not limit the job to the specified memory, just the memory used by some of the more memory-intensive parts of the job (<i>e.g.</i> electron repulsion integrals or storing wavefunction info). For SQM, these options are disabled as they cannot be modified.
 
 For Gaussian, the user can also request to use a checkpoint file. This can be used to either restart a job or save a job's progress. 
 
 == Geometry Optimization ==
 For geometry optimization jobs, you can select a transition state structure optimization or a constrained optimization. 
 
-For constrained optimizations, atoms and bonds can be selected on the molecule are added to the list of constraints. Two bonds or three atoms can be selected to constrain an angle. Three bonds or four atoms can be selected to constrain a torsion. 
+For constrained optimizations, atoms and bonds can be selected on the molecule are added to the list of constraints. Two bonds or three atoms can be selected to constrain an angle. Three bonds or four atoms can be selected to constrain a torsion.
+
+For SQM, TS optimizations and constrained optimizations are unavailable. 
 
 [[https://github.com/QChASM/ChimAARON/blob/images_for_wiki/tools/QMInputBuilder/optimizationSettings.png]]
 == Frequencies ==
 The user can select a temperature. This is used by the QM program to compute whatever thermochemistry it prints. Raman intensities can be requested for Gaussian and ORCA. For Gaussian, high-precision modes can be requested. This results in Gaussian printing 5 decimal places on normal modes as opposed to the default of 3. 
 
+Frequency calculations are unavailable for SQM.
+
 == Solvent ==
 Implicit solvent models, as well as solvent keywords, that are available in the selected QM package are listed. 
 
 = Method =
-For each QM program, several methods are listed. Most of these options are popular DFT functionals. For Gaussian and ORCA, two semi-empirical methods are also listed. For Psi4, two coupled cluster theory options are listed. You can also specify a method keyword by selecting 'other' on the drop down menu. When you export or run an input file with a user-defined keyword, that keyword will be saved. Double-clicking an item on the table of previously-used methods will set the current method to that. 
+For each QM program, several methods are listed. Most of these options are popular DFT functionals. For Gaussian and ORCA, two semi-empirical methods are also listed. For Psi4, two coupled cluster theory options are listed. SQM only has semi-empirical methods. You can also specify a method keyword by selecting 'other' on the drop down menu. When you export or run an input file with a user-defined keyword, that keyword will be saved. Double-clicking an item on the table of previously-used methods will set the current method to that. 
 
 An empirical dispersion correction can be selected, though this typically only applies to DFT calculations. Dispersion corrections can be important for non-covalent interactions, such as a system with two separate molecules. 
 
@@ -64,6 +68,11 @@ can be added to compute the single point energy of the structure. Comment lines 
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/psi4Options.png]]
 
+== SQM ==
+Variables can be added to the <i>&qmmm</i> namelist. See The the "SQM" section in the Amber20 manual for a full list of available options.
+
+[[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/sqmOptions.png]]
+
 = Preview Input File =
 Clicking the 'View' menu option and selecting 'Preview' will open a dialog showing a preview of the file contents. This allows you to check that all intended options are present before exporting the file or running the job. The preview updates automatically when any setting is changed, with exceptions for user-defined keywords. To force the preview to update, click the refresh button in the bottom corner of the preview. 
 
@@ -77,7 +86,7 @@ Applying a preset will set the current options to whatever was saved in that pre
 Presets can be exported to a file. This file may be shared with another SEQCROW user, who can import the presets. 
 
 = Running Jobs =
-The input file is given to one of the external software packages to run a calculation. The executable corresponding to the selected file format should be specified in the 'SEQCROW Jobs' section of the ChimeraX settings. Only one job can be running at a time. Jobs can be monitored using the [https://github.com/QChASM/SEQCROW/wiki/Job-Queue-Tool 'Job Queue' tool].
+The input file is given to one of the external software packages to run a calculation. The executable corresponding to the selected file format should be specified in the 'SEQCROW Jobs' section of the ChimeraX settings. For SQM, SEQCROW will use the executable that comes with ChimeraX. Only one job can be running at a time. Jobs can be monitored using the [https://github.com/QChASM/SEQCROW/wiki/Job-Queue-Tool 'Job Queue' tool].
 
 = Citations =
 1. [https://doi.org/10.1002/chem.201200497 Grimme's quasi-RRHO free energy]
