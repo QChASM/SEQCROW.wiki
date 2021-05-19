@@ -4,10 +4,14 @@ structure modification command that puts a ring on the selected atoms
 == usage ==
 fuseRing <i>atom selection</i> rings <i>ring names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>]
 
+fuseRing available
+
 * atom selection - selection of atoms
 * ring names - one or more (comma separated) ring names from the AaronTools ring library
 * residue names - change modified residue names to the specified names
 * modify - apply changes to the current structure or create a copy of the structure and modify that
+
+* available - print a list of available rings to the log
 
 = highlight =
 outline atoms and bonds to make them stand out more 
@@ -67,7 +71,7 @@ RMSD values are printed to the log
 == usage ==
 rmsdAlign <i>model selection</i> reference <i>model selection</i> <nowiki>[</nowiki>sort <i>true | <b>false</b></i>] <nowiki>[</nowiki>align <i><b>true</b> | false</i>]
 
-* sort - order the atoms before computing the RMSD
+* sort - order the atoms based on a canonical ranking scheme before computing the RMSD
 * align - move structures to the reference. If <i>false</i>, the RMSD will be computed for the unmoved structure relative to the reference structure. 
 
 = sterimol = 
@@ -89,12 +93,16 @@ change substituents on atomic structures
 == usage ==
 substitute <i>atom selection</i> substituents <i>substituent names</i> <nowiki>[newName</nowiki> <i>residue names</i>] <nowiki>[</nowiki>guessAvoid<i> <b>true</b> | false</i>] <nowiki>[</nowiki>modify <i><b>true</b> | false</i>] <nowiki>[</nowiki>useRemoteness <i>true | <b>false</b></i>]
 
+substitute available
+
 * atom selection - selection of atoms (the substituent atom bonded to the rest of the molecule or entire substituent)
 * substituent names - one or more (comma separated) substituent names from the AaronTools substituent library
 * residue names - change modified residue names to the specified names
 * guessAvoid - selected atom and the shortest group connected to it will be replaced with new substituents. Currently only looks within the selected atom's residue. 
 * modify - apply changes to the current structure or create a copy of the structure and modify that
 * useRemoteness - attempt to use distance-based atom names, such as CA, CB, CG, etc.
+
+* available - print a list of available substituents to the log
 
 = tsbond =
 represent a bond as forming/breaking
