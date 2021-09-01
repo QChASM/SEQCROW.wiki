@@ -6,4 +6,6 @@ The Orbital Tool will show molecular orbitals from files where the data is parse
 end
 </pre>
 
-The electron density can also be calculated (this assumes the molecule is in the ground state, and does not currently work for NBO files). Orbital-weighted Fukui donor, acceptor, and dual functions can be visualized as well.
+The electron density can also be calculated (assumes the molecule is in the ground state). Densities cannot currently be calculated for NBO files as the number of electrons is not parsed from the files.
+
+Orbital-weighted Fukui donor, acceptor, and dual functions can be visualized as well, with the same stipulations as electron density.
