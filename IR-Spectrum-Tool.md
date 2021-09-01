@@ -1,0 +1,1 @@
+The IR Spectrum Tool can be used to produce a Boltzmann-weighted spectrum based on vibrational data. This includes standard IR spectra, as well as Raman and vibrational circular dichroism spectra. 
