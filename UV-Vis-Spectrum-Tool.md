@@ -1,0 +1,1 @@
+The UV/Vis Spectrum Tool can produce Boltzmann-weighted spectra for ground state excitations. These excitations can be computed using methods such as TD-DFT, EOM-CC, or ADC. 
