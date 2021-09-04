@@ -12,7 +12,7 @@ Orbital-weighted Fukui donor, acceptor, and dual functions<sup><a href="#Citatio
 
 <img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/fukui_dual_example.png">
 
-The above image shows the orbital-weighted Fukui dual functions of several substituted aromatic molecules. Negative function values (Fukui donor > Fukui acceptor) are red, and positive values (donor < acceptor) are yellow.
+The above image shows the orbital-weighted Fukui dual functions of several substituted aromatic molecules. From left to right: trifluoromethylbenzene, fluorobenzene, and benzaldehyde. Negative function values (Fukui donor > Fukui acceptor) are red, and positive values (donor < acceptor) are yellow.
 
 
 
