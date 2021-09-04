@@ -7,9 +7,12 @@ van der Waals radii options:
 * "Bondi" radii
    * <a href="https://doi.org/10.1021/j100785a001">main group</a>
 
-The buried or free volume can be visualized. Additionally, a steric map can be generated. There are several parameters for these, which can be found on the "visualization" tab. 
+Additionally, a steric map can be generated, with the relevant settings on the "steric map" tab. The buried or free volume can be visualized, with options on the "volume cutout" tab.
 
 <img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/Vbur.png">
+<br>
+<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/Vbur_2.png">
+
 
 # Usage
 ## Calculating %V<sub>bur</sub>
@@ -28,9 +31,9 @@ If the 'use centroid of centers' box is checked, the origin of the sphere will b
 Select the center atom(s) and click 'calculate % buried volume for selected center'. The buried volume, as well as identifiers for the structure and center(s), will appear in the table. 
 
 ## Steric Maps
-To also create a steric map when calculating buried volume, check the 'create steric map' box on the 'visualization' tab. By default, the steric map will be oriented so that the out-of-map direction is the average of the vectors pointing from the ligand coordinating atoms to the center. The y-axis of the map is the vector orthogonal to the plane of best fit for containing the center and all coordinating atoms on the ligand. Alternatively, you can use the display orientation (i.e. how the ligand appears on screen) by checking the 'use display orientation' box. 
+To also create a steric map when calculating buried volume, check the 'create steric map' box on the 'steric map' tab. By default, the steric map will be oriented so that the out-of-map direction is the average of the vectors pointing from the ligand coordinating atoms to the center. The y-axis of the map is the vector orthogonal to the plane of best fit for containing the center and all coordinating atoms on the ligand. Alternatively, you can use the display orientation (i.e. how the ligand appears on screen) by checking the 'use display orientation' box on the 'settings' tab. 
 
-The 'number of points' option controls the number of points along the x- and y-axis. The map can also be labelled with the %V<sub>bur</sub> in that quadrant by checking the 'label quadrants with %V<sub>bur</sub>' box. Regardless of this option, the buried volume in the table will be split into four values corresponding to quadrants I, II, III, and IV. The shape of the map can be set to square or circle, and both shapes will use the radius on the 'calculation' tab. 
+The 'number of points' option controls the number of points along the x- and y-axis. The map can also be labelled with the %V<sub>bur</sub> in that quadrant by checking the 'label quadrants with %V<sub>bur</sub>' box. To split the buried volume reported in the table into quadrants I, II, III, and IV, like the steric map, set the "report volume" option on the 'settings' tab to "quadrants". The shape of the map can be set to square or circle, and both shapes will use the radius on the 'calculation' tab. 
 
 The minimum and maximum values on the steric map can be capped by unchecking the 'automatic min. and max.' box. Values above the maximum will be colored dark red. Values below the minimum will be set to white. 
 
