@@ -8,7 +8,12 @@ end
 
 The electron density can also be calculated (assumes the molecule is in the ground state). Densities cannot currently be calculated for NBO files as the number of electrons is not parsed from the files.
 
-Orbital-weighted Fukui donor, acceptor, and dual functions<sup><a href="#Citations">1</a></sup> can be visualized as well, with the same stipulations as electron density.
+Orbital-weighted Fukui donor, acceptor, and dual functions<sup><a href="#Citations">1</a></sup> can be visualized as well, with the same stipulations as electron density. The Fukui functions highlight regions where the electron density likely changes the most when an electron is either added (acceptor) or removed (donor). This can indicate which sites are more nucleophilic or electrophilic. The Fukui dual function shows both nucleophilic and electrophilic regions at the same time. The functions SEQCROW (and AaronTools) uses only use information from the parent molecule (no added or removed electrons), so the functions only approximately describe how the electron density changes. However, the method of weighting orbitals seems to produce good results. 
+
+<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/fukui_dual_example.png">
+
+The above image shows the orbital-weighted Fukui dual functions of several substituted aromatic molecules. Negative function values (Fukui donor > Fukui acceptor) are red, and positive values (donor < acceptor) are yellow.
+
 
 
 # Citations
