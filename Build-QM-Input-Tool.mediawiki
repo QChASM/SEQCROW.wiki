@@ -1,5 +1,5 @@
 = Overview =
-This tool can be used to build an input file for Gaussian, ORCA, Psi4, or SQM. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. SQM is included with ChimeraX >= 1.2, so it does not need to be installed separately. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other settings can be entered manually. Methods, basis sets, and other options that are defined by the user are stored for use later.
+This tool can be used to build an input file for Gaussian, ORCA, Psi4, SQM, and Q-Chem. The input file can be exported to a file or to the user's clipboard, or run using one of the external software packages through SEQCROW. SQM is included with ChimeraX >= 1.2, so it does not need to be installed separately. There are options for geometry optimizations and frequency calculations. Users can choose from a short list of functionals and basis sets, or enter their own. Many other settings can be entered manually. Methods, basis sets, and other options that are defined by the user are stored for use later.
 
 = Job Options =
 == Execution ==
@@ -7,7 +7,7 @@ This tool can be used to build an input file for Gaussian, ORCA, Psi4, or SQM. T
 
 The user can control the number or CPU cores and memory for the job. Note that Gaussian and ORCA do not limit the job to the specified memory, just the memory used by some of the more memory-intensive parts of the job (<i>e.g.</i> electron repulsion integrals or storing wavefunction info). For SQM, these options are disabled as they cannot be modified.
 
-For Gaussian, the user can also request to use a checkpoint file. This can be used to either restart a job or save a job's progress. 
+For Gaussian, the user can also request to use a checkpoint file. This can be used to either restart a job or save a job's progress. ORCA uses can request a Hessian or wavefunction information to be read.
 
 == Geometry Optimization ==
 For geometry optimization jobs, you can select a transition state structure optimization or a constrained optimization. 
@@ -41,7 +41,7 @@ A few basis sets are enumerated. Different basis sets can be used for different 
 
 For ORCA and Psi4, it is possible to specify auxiliary basis sets. If the basis set is built-in, this will specify the auxiliary version (<i>e.g.</i> specifying cc-pVTZ as an auxiliary "C" basis set for ORCA will result in cc-pVTZ/C being used in the input file). As with methods, other basis set keywords may be specified. 
 
-For Gaussian and ORCA, an effective core potential (ECP) may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). ECP's are basis sets with fewer basis functions for core electrons. They are often employed for heavier elements (row 5+) to reduce the computational cost associated with the number of orbitals on these atoms. The time-saving benefit should be weighed against the accuracy cost that comes with reducing the number of basis functions. The alternative is to use an all-electron basis set with or without including a relativistic correction. Consult you software's manual to see what relativistic corrections are available. Several recommendations from [https://sites.google.com/site/orcainputlibrary/effective-core-potentials the ORCA team] are:
+For Gaussian, ORCA, and Q-Chem, an effective core potential (ECP) may be specified separately (for Psi4, the ECP ought to be included in the basis set definition). ECP's are basis sets with fewer basis functions for core electrons. They are often employed for heavier elements (row 5+) to reduce the computational cost associated with the number of orbitals on these atoms. The time-saving benefit should be weighed against the accuracy cost that comes with reducing the number of basis functions. The alternative is to use an all-electron basis set with or without including a relativistic correction. Consult you software's manual to see what relativistic corrections are available. Several recommendations from [https://sites.google.com/site/orcainputlibrary/effective-core-potentials the ORCA team] are:
 * Do not use an ECP for elements in the first 4 rows of the periodic table. Instead, use an all-electron basis set (<i>e.g.</i> dev2-[X]VP or cc-pV[n]Z).
 * An ECP might not speed up your calculation very much if there is only one heavy metal. 
 * A relativistic correction method might run into numerical issues during geometry optimization. An ECP might be sufficient for optimizing the geometry. 
@@ -90,6 +90,8 @@ Presets can be exported to a file. This file may be shared with another SEQCROW 
 
 = Running Jobs =
 The input file is given to one of the external software packages to run a calculation. The executable corresponding to the selected file format should be specified in the 'SEQCROW Jobs' section of the ChimeraX settings. For SQM, SEQCROW will use the executable that comes with ChimeraX. Only one job can be running at a time. Jobs can be monitored using the [https://github.com/QChASM/SEQCROW/wiki/Job-Queue-Tool 'Job Queue' tool].
+
+Q-Chem jobs cannot currently be run locally through SEQCROW.
 
 = Citations =
 1. [https://doi.org/10.1002/chem.201200497 Grimme's quasi-RRHO free energy]
