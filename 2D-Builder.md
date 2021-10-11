@@ -1,3 +1,3 @@
 With the 2D Builder tool, you can sketch a 2D representation of your molecule and the molecule in ChimeraX. The 3D coordinates can also be refined using a semiempirical method. The sketcher uses <a href="https://web.chemdoodle.com/demos/2d-sketcher">ChemDoodle Web Components</a>. 3D structure generation uses an online web API developed in the <a href="https://cactus.nci.nih.gov/">NCI/CADD</a> group. Refinement with a semiemprical method uses SQM, which is part of <a href="https://ambermd.org/AmberTools.php">AmberTools</a> and included in ChimeraX.
 
-<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/2d_sketcher.png" style="border: 1px solid black;">
+<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/2d_sketcher.png">
