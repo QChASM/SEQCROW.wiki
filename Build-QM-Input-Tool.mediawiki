@@ -73,6 +73,9 @@ Variables can be added to the <i>&qmmm</i> namelist. See The the "SQM" section i
 
 [[https://raw.githubusercontent.com/QChASM/ChimAARON/images_for_wiki/tools/QMInputBuilder/sqmOptions.png]]
 
+== Q-Chem ==
+Settings can be added to the <code>REM</code> section. Extra sections can also be added.
+
 = Preview Input File =
 Clicking the 'View' menu option and selecting 'Preview' will open a dialog showing a preview of the file contents. This allows you to check that all intended options are present before exporting the file or running the job. The preview updates automatically when any setting is changed, with exceptions for user-defined keywords. To force the preview to update, click the refresh button in the bottom corner of the preview. 
 
