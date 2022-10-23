@@ -11,7 +11,7 @@ van der Waals radii options:
 * "Bondi" radii
    * <a href="https://doi.org/10.1021/j100785a001">main group</a>
 
-The solid angle can also be visualized. The projection radius only affects the visualization of the solid angle, not the determination of the solid angle. 
+The solid angle can also be visualized. The projection radius option only affects the visualization of the solid angle, not the determination of the solid angle. 
 
 <img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/solid_angle.png">
 
