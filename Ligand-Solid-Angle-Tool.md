@@ -1,4 +1,4 @@
-The solid angle tool can be used to calculate the <a href="https://en.wikipedia.org/wiki/Solid_angle">solid angle</a> for ligands. The solid angle (SA) in steradians can be converted to a solid <b>cone</b> angle (CA) in degrees/radians by the formula:
+The solid angle tool can be used to calculate the <a href="https://en.wikipedia.org/wiki/Solid_angle">solid angle</a> for ligands. Using this tool is very similar to using the <a href="https://github.com/QChASM/SEQCROW/wiki/Buried-Volume-Tool">Buried Volume Tool</a> or <a href="https://github.com/QChASM/SEQCROW/wiki/Cone-Angle-Tool">Cone Angle Tool</a>. The solid angle (SA) in steradians can be converted to a solid <b>cone</b> angle (CA) in degrees/radians by the formula:
 
 ![f1].
 
@@ -13,10 +13,11 @@ van der Waals radii options:
 
 The solid angle can also be visualized. 
 
+<img src="https://raw.githubusercontent.com/QChASM/SEQCROW/images_for_wiki/tools/solid_angle.png">
 
+Structure from:
 
-Citations:
-1. Giuseppe Antinucci, Busra Dereli, Antonio Vittoria, Peter H. M. Budzelaar, Roberta Cipullo, Georgy P. Goryunov, Pavel S. Kulyabin, Dmitry V. Uborsky, Luigi Cavallo, Christian Ehm, Alexander Z. Voskoboynikov, and Vincenzo Busico
+Giuseppe Antinucci, Busra Dereli, Antonio Vittoria, Peter H. M. Budzelaar, Roberta Cipullo, Georgy P. Goryunov, Pavel S. Kulyabin, Dmitry V. Uborsky, Luigi Cavallo, Christian Ehm, Alexander Z. Voskoboynikov, and Vincenzo Busico
 ACS Catalysis 2022 12 (12), 6934-6945
 DOI: 10.1021/acscatal.2c00976 
 
