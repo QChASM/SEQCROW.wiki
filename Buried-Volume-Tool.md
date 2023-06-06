@@ -1,3 +1,7 @@
+A video tutorial for using this tool can be found on YouTube:
+
+[![Buried Volume Tutorial Video](http://img.youtube.com/vi/kPr4uNgMIWo/0.jpg)](http://www.youtube.com/watch?v=kPr4uNgMIWo "How to Calculate Percent Buried Volume (%Vbur) | SEQCROW Tutorials")
+
 The buried volume tool can be used to calculate the percent of the volume of a sphere that is buried under the van der Waals radii of surrounding atoms. This can be used to quantify steric bulk around a reaction center. See <a href="https://doi.org/10.1021/om8001119"><i>Organometallics</i> 2008, 27, 12, 2679–2681</a> for more details.
  
 van der Waals radii options:
